@@ -2,7 +2,7 @@
 
 Website for the Claude Builder Club at Vanderbilt, a student club in Anthropic's Claude Campus Program. Static Next.js + Tailwind, deployed on Vercel.
 
-Live: https://vanderbilt-cbc.vercel.app
+Live: https://www.claudeatvanderbilt.com/
 
 ## Run locally
 

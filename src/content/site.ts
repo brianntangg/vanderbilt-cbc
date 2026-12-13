@@ -26,7 +26,7 @@ export const site: Site = {
   name: "Claude Builder Club at Vanderbilt",
   shortName: "CBC Vanderbilt",
   tagline: "Vanderbilt's student community for building with Claude",
-  url: "https://vanderbilt-cbc.vercel.app",
+  url: "https://www.claudeatvanderbilt.com",
   contactEmail: "claudeatvanderbilt@gmail.com",
   memberSignupUrl: "https://www.jotform.com/253555944387168",
   socials: {
