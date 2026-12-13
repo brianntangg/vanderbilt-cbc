@@ -31,15 +31,21 @@ export const events: ClubEvent[] = [
     title: "Workshop: Claude Code & Skills",
     type: "workshop",
     date: "2026-11-17",
+    time: "6:00–7:00 PM",
+    location: "Buttrick 101",
     description:
       "A hands-on workshop on Claude Code and Skills. Bring a laptop and leave with a working setup.",
+    slidesUrl: "/slides/2026-11-17-claude-code-skills.pdf",
   },
   {
     id: "2026-12-02-workshop",
     title: "AI Agents Workshop",
     type: "workshop",
     date: "2026-12-02",
+    time: "6:00–7:00 PM",
+    location: "FGH 136",
     description: "Our last workshop of the semester: a hands-on session on building AI agents with Claude, where we built a job scout agent that finds internships and jobs.",
+    slidesUrl: "/slides/2026-12-02-ai-agents.pdf",
   },
   {
     id: "spring-2027-hackathon",
