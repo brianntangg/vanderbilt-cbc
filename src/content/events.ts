@@ -36,10 +36,10 @@ export const events: ClubEvent[] = [
   },
   {
     id: "2026-12-02-workshop",
-    title: "CBC Workshop",
+    title: "AI Agents Workshop",
     type: "workshop",
     date: "2026-12-02",
-    description: "Our last workshop of the semester. Topic coming soon.",
+    description: "Our last workshop of the semester: a hands-on session on building AI agents with Claude, where we built a job scout agent that finds internships and jobs.",
   },
   {
     id: "spring-2027-hackathon",
